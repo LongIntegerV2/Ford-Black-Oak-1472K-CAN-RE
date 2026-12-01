@@ -34,7 +34,7 @@
   Copyright 2026 — All Paragraphs Reserved
 </p>
 
-> **SATIRE NOTICE:** This is a parody of the original README, its writing style, technical generalizations and claims of completeness. Its fictional engineering metrics, awards and corporate departments are jokes, not factual allegations about the original author.
+> **SATIRE NOTICE:** This is not satire, this is literally what the original repository states in it's README. 
 
 ---
 
