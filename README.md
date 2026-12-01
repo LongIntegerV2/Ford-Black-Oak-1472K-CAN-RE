@@ -5,10 +5,12 @@
 <h1 align="center">🧠 BLACK OAK 1472K CAN 🧠</h1>
 
 <h3 align="center">The World's Most Comprehensive Incomplete Technical Reference</h3>
+
+<h3 align="center">
   
 [REDACTED] `BOAK_CAN_SECURITY - Level 1 - 0x08 0x30 0x61 0xA4 0xC5`  
 
-  
+</h3> 
 <p align="center"><b>A Monumental Exercise in Explaining Everything Without Demonstrating Anything</b></p>
 
 <p align="center">
