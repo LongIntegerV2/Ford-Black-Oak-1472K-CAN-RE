@@ -6,7 +6,7 @@
 
 <h3 align="center">The World's Most Comprehensive Incomplete Technical Reference</h3>
   
-[REDACTED] Seed Key: `"BOAK_CAN_SECURITY"	"Level 1"	"8"	"48"	"97"	"164"	"197"	"0"	"0"`  
+[REDACTED] `BOAK_CAN_SECURITY - Level 1 - 0x08 0x30 0x61 0xA4 0xC5`  
 
   
 <p align="center"><b>A Monumental Exercise in Explaining Everything Without Demonstrating Anything</b></p>
